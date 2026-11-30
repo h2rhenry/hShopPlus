@@ -1,0 +1,74 @@
+shop: blocks
+items:
+  stone:
+    item:
+      type: VANILLA
+      material: STONE
+    buy: 10
+    sell: 2
+  cobblestone:
+    item:
+      type: VANILLA
+      material: COBBLESTONE
+    buy: 6
+    sell: 1
+  dirt:
+    item:
+      type: VANILLA
+      material: DIRT
+    buy: 4
+    sell: 1
+  gravel:
+    item:
+      type: VANILLA
+      material: GRAVEL
+    buy: 6
+    sell: 1
+  sand:
+    item:
+      type: VANILLA
+      material: SAND
+    buy: 6
+    sell: 1
+  glass:
+    item:
+      type: VANILLA
+      material: GLASS
+    buy: 10
+    sell: 2
+  oak_log:
+    item:
+      type: VANILLA
+      material: OAK_LOG
+    buy: 14
+    sell: 3
+  spruce_log:
+    item:
+      type: VANILLA
+      material: SPRUCE_LOG
+    buy: 14
+    sell: 3
+  oak_planks:
+    item:
+      type: VANILLA
+      material: OAK_PLANKS
+    buy: 4
+    sell: 1
+  bricks:
+    item:
+      type: VANILLA
+      material: BRICKS
+    buy: 40
+    sell: 8
+  stone_bricks:
+    item:
+      type: VANILLA
+      material: STONE_BRICKS
+    buy: 12
+    sell: 3
+  deepslate:
+    item:
+      type: VANILLA
+      material: DEEPSLATE
+    buy: 12
+    sell: 3

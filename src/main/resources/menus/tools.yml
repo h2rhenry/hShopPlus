@@ -1,0 +1,28 @@
+shop:
+  id: tools
+  title: "&8Shortcuts"
+  size: 9
+  parent: main
+  fill:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+  buttons:
+    shop:
+      slot: 2
+      material: EMERALD
+      name: "&aMain shop"
+      actions:
+        - "[OPEN] main"
+        - "[SOUND] ui.button.click 1.0 1.0"
+    sell:
+      slot: 4
+      material: HOPPER
+      name: "&6Sell GUI"
+      actions:
+        - "[SELLGUI]"
+    close:
+      slot: 6
+      material: BARRIER
+      name: "&cClose"
+      actions:
+        - "[CLOSE]"

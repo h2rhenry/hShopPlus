@@ -1,0 +1,74 @@
+shop: minerals
+items:
+  coal:
+    item:
+      type: VANILLA
+      material: COAL
+    buy: 12
+    sell: 6
+  iron_ingot:
+    item:
+      type: VANILLA
+      material: IRON_INGOT
+    buy: 30
+    sell: 15
+  copper_ingot:
+    item:
+      type: VANILLA
+      material: COPPER_INGOT
+    buy: 12
+    sell: 6
+  gold_ingot:
+    item:
+      type: VANILLA
+      material: GOLD_INGOT
+    buy: 60
+    sell: 30
+  diamond:
+    item:
+      type: VANILLA
+      material: DIAMOND
+    buy: 240
+    sell: 120
+    stock:
+      enabled: true
+      initial: 1500
+      target: 2000
+      min: 0
+      max: 10000
+  emerald:
+    item:
+      type: VANILLA
+      material: EMERALD
+    buy: 150
+    sell: 75
+  lapis_lazuli:
+    item:
+      type: VANILLA
+      material: LAPIS_LAZULI
+    buy: 10
+    sell: 5
+  redstone:
+    item:
+      type: VANILLA
+      material: REDSTONE
+    buy: 10
+    sell: 5
+  quartz:
+    item:
+      type: VANILLA
+      material: QUARTZ
+    buy: 16
+    sell: 8
+  netherite_ingot:
+    item:
+      type: VANILLA
+      material: NETHERITE_INGOT
+    buy: 4000
+    sell: 2000
+    stock:
+      enabled: true
+      initial: 100
+      target: 200
+      min: 0
+      max: 1000

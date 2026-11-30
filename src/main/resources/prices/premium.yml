@@ -1,0 +1,21 @@
+shop: premium
+optional: true
+items:
+  elytra:
+    item:
+      type: VANILLA
+      material: ELYTRA
+    buy: 500
+    sell: 0
+  totem_of_undying:
+    item:
+      type: VANILLA
+      material: TOTEM_OF_UNDYING
+    buy: 150
+    sell: 0
+  beacon:
+    item:
+      type: VANILLA
+      material: BEACON
+    buy: 300
+    sell: 0

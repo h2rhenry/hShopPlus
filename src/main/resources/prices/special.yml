@@ -1,0 +1,15 @@
+shop: special
+optional: true
+items:
+  nether_star:
+    item:
+      type: VANILLA
+      material: NETHER_STAR
+    buy: 40
+    sell: 0
+  dragon_egg:
+    item:
+      type: VANILLA
+      material: DRAGON_EGG
+    buy: 250
+    sell: 0

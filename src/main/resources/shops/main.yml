@@ -1,0 +1,54 @@
+shop:
+  id: main
+  title: "&8hShopPlus"
+  size: 27
+  fill:
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+  buttons:
+    minerals:
+      slot: 10
+      material: DIAMOND
+      name: "&bMinerals"
+      lore:
+        - "&7Ores, ingots and gems"
+      actions:
+        - "[OPEN] minerals"
+    farming:
+      slot: 12
+      material: WHEAT
+      name: "&aFarming"
+      lore:
+        - "&7Crops and food"
+      actions:
+        - "[OPEN] farming"
+    blocks:
+      slot: 14
+      material: BRICKS
+      name: "&6Blocks"
+      lore:
+        - "&7Building materials"
+      actions:
+        - "[OPEN] blocks"
+    custom:
+      slot: 16
+      material: NETHER_STAR
+      name: "&dCustom Items"
+      lore:
+        - "&7Special items"
+      actions:
+        - "[OPEN] custom-items"
+    sell:
+      slot: 22
+      material: HOPPER
+      name: "&6Sell GUI"
+      lore:
+        - "&7Sell items for money"
+      actions:
+        - "[SELLGUI]"
+    close:
+      slot: 26
+      material: BARRIER
+      name: "&cClose"
+      actions:
+        - "[CLOSE]"

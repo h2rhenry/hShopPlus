@@ -1,0 +1,73 @@
+shop:
+  id: blocks
+  title: "&8Block Shop"
+  size: 54
+  parent: main
+  economy:
+    provider: VAULT
+    currency: default
+  fill:
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+  content:
+    slots: ["10-16", "19-25", "28-34"]
+    items:
+      - stone
+      - cobblestone
+      - dirt
+      - gravel
+      - sand
+      - glass
+      - oak_log
+      - spruce_log
+      - oak_planks
+      - bricks
+      - stone_bricks
+      - deepslate
+  buttons:
+    previous:
+      slot: 45
+      material: ARROW
+      name: "&ePrevious page &8({page}/{pages})"
+    next:
+      slot: 53
+      material: ARROW
+      name: "&eNext page &8({page}/{pages})"
+    back:
+      slot: 49
+      material: BARRIER
+      name: "&cBack"
+      actions:
+        - "[BACK]"
+    quantity-1:
+      slot: 47
+      material: PAPER
+      name: "&fQuantity: 1"
+      lore:
+        - "&7Selected: &f{quantity}"
+      actions:
+        - "[QUANTITY] 1"
+    quantity-8:
+      slot: 48
+      material: PAPER
+      name: "&fQuantity: 8"
+      actions:
+        - "[QUANTITY] 8"
+    quantity-32:
+      slot: 50
+      material: PAPER
+      name: "&fQuantity: 32"
+      actions:
+        - "[QUANTITY] 32"
+    quantity-64:
+      slot: 51
+      material: PAPER
+      name: "&fQuantity: 64"
+      actions:
+        - "[QUANTITY] 64"
+    sell-menu:
+      slot: 52
+      material: HOPPER
+      name: "&6Sell GUI"
+      actions:
+        - "[SELLGUI]"

@@ -1,0 +1,62 @@
+shop: farming
+items:
+  wheat:
+    item:
+      type: VANILLA
+      material: WHEAT
+    buy: 8
+    sell: 4
+  carrot:
+    item:
+      type: VANILLA
+      material: CARROT
+    buy: 6
+    sell: 3
+  potato:
+    item:
+      type: VANILLA
+      material: POTATO
+    buy: 6
+    sell: 3
+  beetroot:
+    item:
+      type: VANILLA
+      material: BEETROOT
+    buy: 6
+    sell: 3
+  melon_slice:
+    item:
+      type: VANILLA
+      material: MELON_SLICE
+    buy: 3
+    sell: 1.5
+  pumpkin:
+    item:
+      type: VANILLA
+      material: PUMPKIN
+    buy: 12
+    sell: 6
+  sugar_cane:
+    item:
+      type: VANILLA
+      material: SUGAR_CANE
+    buy: 6
+    sell: 3
+  cocoa_beans:
+    item:
+      type: VANILLA
+      material: COCOA_BEANS
+    buy: 8
+    sell: 4
+  bread:
+    item:
+      type: VANILLA
+      material: BREAD
+    buy: 16
+    sell: 8
+  apple:
+    item:
+      type: VANILLA
+      material: APPLE
+    buy: 10
+    sell: 5

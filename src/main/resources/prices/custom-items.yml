@@ -1,0 +1,50 @@
+shop: custom-items
+items:
+  excalibur:
+    item:
+      type: VANILLA
+      material: DIAMOND_SWORD
+      name: "&6Excalibur"
+      lore:
+        - "&7A blade fit for a king"
+      custom-model-data: 1001
+      flags: [HIDE_ATTRIBUTES]
+      enchantments:
+        sharpness: 5
+        unbreaking: 3
+    buy: 5000
+    sell: 1500
+    dynamic: false
+    stock:
+      enabled: true
+      initial: 20
+      target: 20
+      min: 0
+      max: 100
+      limit-purchases: true
+  lucky_apple:
+    item:
+      type: VANILLA
+      material: GOLDEN_APPLE
+      name: "&eLucky Apple"
+      glow: true
+    buy: 250
+    sell: 100
+  swift_potion:
+    item:
+      type: VANILLA
+      material: POTION
+      name: "&bPotion of Swiftness"
+      potion: swiftness
+    buy: 120
+    sell: 40
+  legendary_sword:
+    enabled: false
+    item:
+      type: MMOITEMS
+      mmoitems:
+        item-type: SWORD
+        item-id: THAN_KIEM_LAC_LONG
+    buy: 25000
+    sell: 8000
+    dynamic: false

@@ -1,0 +1,36 @@
+name: hShopPlus
+version: '${version}'
+main: corelinks.henry.hshopplus.HenryShopPlus
+api-version: '1.21'
+authors: [Henry]
+description: Multi-currency GUI shop, sell GUI and hybrid dynamic economy
+softdepend: [Vault, PlayerPoints, CoinsEngine, PlaceholderAPI, MMOItems, MythicLib]
+
+commands:
+  shop:
+    description: Open the shop
+    usage: /shop [menu]
+    permission: hshopplus.use
+  sell:
+    description: Open the sell GUI
+    usage: /sell
+    permission: hshopplus.sell
+  hshopplus:
+    description: hShopPlus administration
+    usage: /hshopplus help
+    aliases: [hshop, hsp]
+    permission: hshopplus.admin
+
+permissions:
+  hshopplus.admin:
+    description: Administrative access
+    default: op
+  hshopplus.use:
+    description: Use the shop
+    default: true
+  hshopplus.sell:
+    description: Use the sell GUI
+    default: true
+  hshopplus.bypass.dynamic:
+    description: Transactions do not influence virtual stock or market statistics
+    default: op

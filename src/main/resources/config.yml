@@ -1,0 +1,135 @@
+database:
+  file: data/economy.db
+  flush-interval-seconds: 5
+  backup:
+    enabled: true
+    on-startup: true
+    interval-hours: 12
+    max-backups: 10
+
+shop:
+  main-menu: main
+  default-quantity: 1
+  max-quantity: 2304
+  click-cooldown-ms: 200
+  item-lore:
+    buy:
+      - ""
+      - "&7Buy: &a{buy_price} &8(x{quantity}: {buy_total})"
+      - "&8Left-click to buy, shift-click for 64"
+    sell:
+      - "&7Sell: &6{sell_price} &8(x{quantity}: {sell_total})"
+      - "&8Right-click to sell, shift-click for all"
+    stock:
+      - "&7Stock: &f{stock}&8/&7{stock_target}"
+    trend:
+      - "&7Price trend: &f{trend}"
+    quantity:
+      - ""
+      - "&7Selected quantity: &f{quantity}"
+
+sell-gui:
+  title: "&8Sell Items"
+  rows: 6
+  economy:
+    provider: VAULT
+    currency: default
+  confirmation:
+    gui: true
+    individual: false
+  keep-open-after-sell: true
+  allow-damaged: false
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+  buttons:
+    cancel:
+      slot: 45
+      material: RED_STAINED_GLASS_PANE
+      name: "&cCancel"
+      lore:
+        - "&7Return all items and close"
+    sell-all:
+      slot: 47
+      material: HOPPER
+      name: "&6Sell inventory"
+      lore:
+        - "&7Sell every sellable item in your inventory"
+      pending:
+        material: ORANGE_STAINED_GLASS_PANE
+        name: "&eClick again to sell inventory"
+        lore:
+          - "&7You will receive &a{total}"
+    confirm:
+      slot: 53
+      material: LIME_STAINED_GLASS_PANE
+      name: "&aSell items"
+      lore:
+        - "&7Sell the items above for &a{total}"
+      pending:
+        material: YELLOW_STAINED_GLASS_PANE
+        name: "&eClick again to confirm"
+        lore:
+          - "&7You will receive &a{total}"
+  info:
+    slot: 49
+    material: PAPER
+    name: "&eSale summary"
+    lore:
+      - "&7Place items in the slots above"
+      - "&8Press Q on an item to sell only that stack"
+    line-format: "&f{amount}x {item} &7@ &a{unit} &8= &a{total}"
+    max-lines: 8
+    empty:
+      - "&cNothing sellable yet"
+    footer:
+      - ""
+      - "&7Items: &f{count}"
+      - "&7Unsellable: &f{unsellable}"
+      - "&7Estimated total: &a{total}"
+
+limits:
+  max-quantity-per-transaction: 2304
+  max-transactions-per-minute: 30
+  market-impact:
+    window-minutes: 60
+    max-items-per-player-per-item: 512
+  abnormal-volume-threshold: 1500
+
+sounds:
+  menu-open: block.chest.open 0.6 1.2
+  menu-click: ui.button.click 0.7 1.0
+  buy-success: entity.experience_orb.pickup 0.8 1.2
+  sell-success: entity.player.levelup 0.6 1.4
+  confirm-prompt: block.note_block.pling 0.8 1.6
+  failure: entity.villager.no 0.8 1.0
+
+dynamic-economy:
+  enabled: true
+  update:
+    interval: 180
+    unit: MINUTES
+    update-on-startup: false
+    catch-up-after-restart: true
+    max-catch-up-cycles: 8
+    broadcast: false
+  calculation:
+    stock-weight: 0.6
+    demand-weight: 0.4
+    ema-alpha: 0.3
+    demand-sensitivity: 0.5
+    min-multiplier: 0.7
+    max-multiplier: 1.5
+    max-price-change: 0.15
+    reference-volume: 256
+  stabilization:
+    enabled: true
+    stock-recovery-rate: 0.05
+  stock:
+    enabled: true
+    default-initial-stock: 1000
+    default-target-stock: 1000
+    default-min-stock: 0
+    default-max-stock: 100000
+  history:
+    retention-days: 90
